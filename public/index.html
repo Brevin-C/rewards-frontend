@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0, user-scalable=no">
+    <title>Titan FIl</title>
+    <link rel="icon" href="./258.ico">
+    <title><%= htmlWebpackPlugin.options.title %></title>
+    <script type='text/javascript'>
+      (function(a, b, c, d, e, j, s) {
+          a._t = d;
+          a[d] = a[d] || function() {
+              (a[d].a = a[d].a || []).push(arguments)
+          };
+          j = b.createElement(c),
+              s = b.getElementsByTagName(c)[0];
+          j.async = true;
+          j.charset = 'UTF-8';
+          j.src = 'https://chat.mix-chat.com/entry.js';
+          s.parentNode.insertBefore(j, s);
+      })(window, document, 'script', '_MIXDESK');
+      _MIXDESK('entId', 'f57426f861f4a7e02e7e05405df1e27c');
+      _MIXDESK('withoutBtn');
+      localStorage.setItem('MEIQIA_PANEL_VISIBILITY','hidden')
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  </body>
+</html>
